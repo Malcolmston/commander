@@ -14,7 +14,7 @@ definitions and reproducible behavioral comparisons against
 Install the initial standalone release:
 
 ```sh
-go get github.com/malcolmston/commander@v0.1.0
+go get goported.com/commander@v0.2.0
 ```
 
 Requires Go 1.24.7 or newer. No third-party Go modules are required.
@@ -29,7 +29,7 @@ import (
     "fmt"
     "os"
 
-    "github.com/malcolmston/commander"
+    "goported.com/commander"
 )
 
 func main() {

@@ -1,7 +1,7 @@
 {
   "library": "commander",
   "upstream": "commander@14.0.3",
-  "goModule": "github.com/malcolmston/commander",
+  "goModule": "goported.com/commander",
   "cases": 78,
   "match": 78,
   "mismatch": 0,
